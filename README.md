@@ -53,8 +53,8 @@ All photos show Keanu Reeves, come from Wikimedia Commons and are resized to
   by anna Hanks, [CC BY 2.0][by-2]
 - `images/deauville_2015.jpg`: [Keanu Reeves (crop and levels).jpg][deauville]
   by Marybel Le Pape, [CC BY-SA 4.0][by-sa-4]
-- `images/e3_2019.jpg`: [Xbox E3 2019 Keanu Reeves (2).jpg][e3]
-  by Microsoft Corporation, [CC BY-SA 4.0][by-sa-4]
+- `images/comic_con_2024.jpg`: [Keanu Reeves SDCC 2024 1.jpg][comic-con]
+  by Chris Roth, [CC BY-SA 2.0][by-sa-2]
 - `images/sao_paulo_2019.jpg`: [Keanu Reeves-2019.jpg][sao-paulo]
   by Governo do Estado de São Paulo, [CC BY 2.0][by-2]
 - `images/concert_2026.jpg`:
@@ -63,8 +63,9 @@ All photos show Keanu Reeves, come from Wikimedia Commons and are resized to
 
 [red-carpet]: https://commons.wikimedia.org/wiki/File:Keanu_Reeves_2014.jpg
 [deauville]: https://commons.wikimedia.org/wiki/File:Keanu_Reeves_%28crop_and_levels%29.jpg
-[e3]: https://commons.wikimedia.org/wiki/File:Xbox_E3_2019_Keanu_Reeves_%282%29.jpg
+[comic-con]: https://commons.wikimedia.org/wiki/File:Keanu_Reeves_SDCC_2024_1.jpg
 [sao-paulo]: https://commons.wikimedia.org/wiki/File:Keanu_Reeves-2019.jpg
 [concert]: https://commons.wikimedia.org/wiki/File:Keanu_Reeves_%E2%80%93_Dogstar_%E2%80%93_Tons_of_Rock_2026-1.jpg
 [by-2]: https://creativecommons.org/licenses/by/2.0/
+[by-sa-2]: https://creativecommons.org/licenses/by-sa/2.0/
 [by-sa-4]: https://creativecommons.org/licenses/by-sa/4.0/
