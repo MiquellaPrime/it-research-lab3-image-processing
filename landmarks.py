@@ -4,7 +4,7 @@ import cv2
 import dlib
 import numpy as np
 
-UPSAMPLE_TIMES = 2
+UPSAMPLE_TIMES = 1
 POINT_RADIUS = 2
 POINT_COLOR = (0, 255, 0)
 
