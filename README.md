@@ -1,0 +1,26 @@
+# Image processing with OpenCV and dlib
+
+## Photo credits
+
+All photos show Keanu Reeves, come from Wikimedia Commons and are resized to
+960 px in width.
+
+- `images/red_carpet_2014.jpg`: [Keanu Reeves 2014.jpg][red-carpet]
+  by anna Hanks, [CC BY 2.0][by-2]
+- `images/deauville_2015.jpg`: [Keanu Reeves (crop and levels).jpg][deauville]
+  by Marybel Le Pape, [CC BY-SA 4.0][by-sa-4]
+- `images/e3_2019.jpg`: [Xbox E3 2019 Keanu Reeves (2).jpg][e3]
+  by Microsoft Corporation, [CC BY-SA 4.0][by-sa-4]
+- `images/sao_paulo_2019.jpg`: [Keanu Reeves-2019.jpg][sao-paulo]
+  by Governo do Estado de São Paulo, [CC BY 2.0][by-2]
+- `images/concert_2026.jpg`:
+  [Keanu Reeves – Dogstar – Tons of Rock 2026-1.jpg][concert]
+  by Birgit Fostervold, [CC BY-SA 4.0][by-sa-4]
+
+[red-carpet]: https://commons.wikimedia.org/wiki/File:Keanu_Reeves_2014.jpg
+[deauville]: https://commons.wikimedia.org/wiki/File:Keanu_Reeves_%28crop_and_levels%29.jpg
+[e3]: https://commons.wikimedia.org/wiki/File:Xbox_E3_2019_Keanu_Reeves_%282%29.jpg
+[sao-paulo]: https://commons.wikimedia.org/wiki/File:Keanu_Reeves-2019.jpg
+[concert]: https://commons.wikimedia.org/wiki/File:Keanu_Reeves_%E2%80%93_Dogstar_%E2%80%93_Tons_of_Rock_2026-1.jpg
+[by-2]: https://creativecommons.org/licenses/by/2.0/
+[by-sa-4]: https://creativecommons.org/licenses/by-sa/4.0/
