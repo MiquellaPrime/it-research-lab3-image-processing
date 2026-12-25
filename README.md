@@ -1,5 +1,39 @@
 # Image processing with OpenCV and dlib
 
+## Setup
+
+Requires [uv](https://docs.astral.sh/uv/).
+
+```sh
+uv sync
+```
+
+Task 2 needs the dlib landmark model. Download and unpack it (run the command
+again if the connection drops, the download resumes):
+
+```sh
+curl -fL -C - --create-dirs \
+  -o models/shape_predictor_68_face_landmarks.dat.bz2 \
+  https://dlib.net/files/shape_predictor_68_face_landmarks.dat.bz2 &&
+  bunzip2 models/shape_predictor_68_face_landmarks.dat.bz2
+```
+
+## Usage
+
+Task 1, rotation and linear contrast (`new = alpha * image + beta`):
+
+```sh
+uv run python task1.py
+```
+
+Task 2, 68 face landmarks on five photos:
+
+```sh
+uv run python task2.py
+```
+
+The results are saved to `output/task1` and `output/task2`.
+
 ## Photo credits
 
 All photos show Keanu Reeves, come from Wikimedia Commons and are resized to
