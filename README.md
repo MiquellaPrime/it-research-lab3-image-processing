@@ -2,10 +2,18 @@
 
 ## Setup
 
-Requires [uv](https://docs.astral.sh/uv/).
+With [uv](https://docs.astral.sh/uv/):
 
 ```sh
 uv sync
+```
+
+Or with pip (Python 3.13+):
+
+```sh
+python3 -m venv .venv
+source .venv/bin/activate
+pip install -r requirements.txt
 ```
 
 Task 2 needs the dlib landmark model. Download and unpack it (run the command
@@ -19,6 +27,8 @@ curl -fL -C - --create-dirs \
 ```
 
 ## Usage
+
+With pip, run the scripts with `python` instead of `uv run python`.
 
 Task 1, rotation and linear contrast (`new = alpha * image + beta`):
 

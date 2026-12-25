@@ -15,6 +15,14 @@ repos:
     rev: 0.14.0
     hooks:
       - id: uv-lock
+      - id: uv-export
+        args:
+          - --frozen
+          - --format=requirements-txt
+          - --no-hashes
+          - --no-dev
+          - --output-file=requirements.txt
+          - --quiet
 
   - repo: https://github.com/astral-sh/ruff-pre-commit
     rev: v0.17.8
