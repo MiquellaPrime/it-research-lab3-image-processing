@@ -21,6 +21,31 @@ wheels = [
 ]
 
 [[package]]
+name = "dlib-bin"
+version = "20.0.1.post1"
+source = { registry = "https://pypi.org/simple" }
+wheels = [
+    { url = "https://files.pythonhosted.org/packages/57/33/3909cee823cf36f4607e83a80442754ae27b578fbd49c8de2e1a9fe200bb/dlib_bin-20.0.1.post1-cp313-cp313-macosx_14_0_arm64.whl", hash = "sha256:6b95800ca9ba7edad9a98b43522779aec03123e4f5792ec49a62611cd02a985b", size = 3051250, upload-time = "2026-10-02T07:53:59.411Z" },
+    { url = "https://files.pythonhosted.org/packages/ec/25/27a31cced53209063796f7508538627a21ccf4fb2ca01fc53c7b7f1052c7/dlib_bin-20.0.1.post1-cp313-cp313-manylinux_2_27_aarch64.manylinux_2_28_aarch64.whl", hash = "sha256:cee8fe193df6c3bde4aa2888809921d6aa58414f689e443d5bd3b3b818ad0f43", size = 3554092, upload-time = "2026-10-02T07:54:00.968Z" },
+    { url = "https://files.pythonhosted.org/packages/09/9b/4ecf1b0cf16d3d768c2da37ac69bc506900a6a5c68c36837e80f7e1228b8/dlib_bin-20.0.1.post1-cp313-cp313-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl", hash = "sha256:b4f103377894f6097b54c0814f0f66e9d7e5129886ff6372e8f12778664b2fb4", size = 4170857, upload-time = "2026-10-02T07:54:02.377Z" },
+    { url = "https://files.pythonhosted.org/packages/ad/e5/2bc101a5de75f593e0ed6eb371860834fbb35a42b63b95c053cb6326648b/dlib_bin-20.0.1.post1-cp313-cp313-musllinux_1_2_aarch64.whl", hash = "sha256:68aa1eceebf9fad1b721b2eac0d6c214fefd6e0b794f580b896e82302995191f", size = 4714429, upload-time = "2026-10-02T07:54:03.925Z" },
+    { url = "https://files.pythonhosted.org/packages/ee/a4/224f25e46bbd75eaf17ea1fdbe877ea7ea1d06eab171f488d98240bc4341/dlib_bin-20.0.1.post1-cp313-cp313-musllinux_1_2_x86_64.whl", hash = "sha256:58950e0fa215dc17c37d3107b4f6f7433b2c6b91d5992056f4eac26d05e5971f", size = 5369255, upload-time = "2026-10-02T07:54:05.72Z" },
+    { url = "https://files.pythonhosted.org/packages/d2/3a/44217b571070df04f662cddc2b57225d4376d988d7735f6c42560264ac08/dlib_bin-20.0.1.post1-cp313-cp313-win_amd64.whl", hash = "sha256:c7fd030b5980a288a1db20bdde1abecf0b836036ab0ec78767a53cdf210d826d", size = 2800059, upload-time = "2026-10-02T07:54:07.21Z" },
+    { url = "https://files.pythonhosted.org/packages/45/8b/0994fa9e7cc2f8c01ac720490284fbd950347838b90ef311ba2b301d8abc/dlib_bin-20.0.1.post1-cp314-cp314-macosx_14_0_arm64.whl", hash = "sha256:aa0e4def28d25420ae53b4d91f765ad261c6c86538f3737f569451a4aab84a47", size = 3052568, upload-time = "2026-10-02T07:54:08.769Z" },
+    { url = "https://files.pythonhosted.org/packages/04/6b/35e046b8cbe71e05e1a3ed1cff0e321580b036b8628a6900c979c2f9cefd/dlib_bin-20.0.1.post1-cp314-cp314-manylinux_2_27_aarch64.manylinux_2_28_aarch64.whl", hash = "sha256:cb8c9cb9fb5641e2c55c0abbd671261789f8e82dc40005a93f4b9588fcf7cabc", size = 3561491, upload-time = "2026-10-02T07:54:10.236Z" },
+    { url = "https://files.pythonhosted.org/packages/a7/80/adbf64ae5ea0388a256ca6dace79f602910d41640581c7eb7793e36a9cbb/dlib_bin-20.0.1.post1-cp314-cp314-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl", hash = "sha256:4ce0c61487d15fecb9f902102898d4aef9b6ba114ee8a30efc8a2f1338df9c59", size = 4173362, upload-time = "2026-10-02T07:54:11.83Z" },
+    { url = "https://files.pythonhosted.org/packages/72/61/b4632e2096d0a021c8e8921d5fa53dc53398cc0138750e1783b2b231e3b1/dlib_bin-20.0.1.post1-cp314-cp314-musllinux_1_2_aarch64.whl", hash = "sha256:e472b120ba88815ecf775c0deadfd8124d3c943a9686c19b9094e0ac00ad3086", size = 4727108, upload-time = "2026-10-02T07:54:13.376Z" },
+    { url = "https://files.pythonhosted.org/packages/c5/2e/c2fd2de44fd0919add2c9e3e4ebc7b7ba6f9b8da45a41fa78069f2a0eea8/dlib_bin-20.0.1.post1-cp314-cp314-musllinux_1_2_x86_64.whl", hash = "sha256:105517fa99ea91bb519236dacc9fe3d127c13ada42a7706c00bcb9f643e02eac", size = 5372936, upload-time = "2026-10-02T07:54:14.828Z" },
+    { url = "https://files.pythonhosted.org/packages/2c/b8/b79cc0fc396e106c99dd6b2f64784e1876a9bed986bd89f29540fffe90b2/dlib_bin-20.0.1.post1-cp314-cp314-win_amd64.whl", hash = "sha256:6b076803d6225a7e19f7afbb03614197cb0b36f2e46c064d0e03a15f1ce57bc8", size = 2882023, upload-time = "2026-10-02T07:54:16.366Z" },
+    { url = "https://files.pythonhosted.org/packages/81/99/42aa7f3e0f4deb131b7ab6bb963c3b43a1d59127b3e9c94605340fe09f8b/dlib_bin-20.0.1.post1-cp315-cp315-macosx_14_0_arm64.whl", hash = "sha256:8449e61fdfa9b1d9d898dfcd359b3887a61c86ff688f51f2225bcbbe15e62b8e", size = 3052563, upload-time = "2026-10-02T07:54:17.86Z" },
+    { url = "https://files.pythonhosted.org/packages/44/54/266ba2037a892e84fca45cfc9128b91f949a9cdecdf9312001a265dd3ba5/dlib_bin-20.0.1.post1-cp315-cp315-manylinux_2_27_aarch64.manylinux_2_28_aarch64.whl", hash = "sha256:41d880c48984783eaa8240d3f7f7adbb73ecf903708569465899c2973d58e6cd", size = 3561485, upload-time = "2026-10-02T07:54:19.254Z" },
+    { url = "https://files.pythonhosted.org/packages/cc/21/0575f9f334328fd69dc904c86674dd651d151d7ef5e931579f8ba3768396/dlib_bin-20.0.1.post1-cp315-cp315-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl", hash = "sha256:465323672c3d38b798dcf999bbc1d0524ad3778ef8e94035a5219ccabbe06b25", size = 4173361, upload-time = "2026-10-02T07:54:20.728Z" },
+    { url = "https://files.pythonhosted.org/packages/08/40/b6e98acba2ff59e49bd3cadb9742c8505530bb0cafc9022bc97a4cafe8f7/dlib_bin-20.0.1.post1-cp315-cp315-musllinux_1_2_aarch64.whl", hash = "sha256:1aa464252e66d3d3d270de55184feab0eb5af6aa9b6e8b8119395c2c5db27079", size = 4727110, upload-time = "2026-10-02T07:54:22.253Z" },
+    { url = "https://files.pythonhosted.org/packages/c8/6a/1655fcb7722e44b4a429f0d4342867cea1f452a2951f8a0586631b6b6f99/dlib_bin-20.0.1.post1-cp315-cp315-musllinux_1_2_x86_64.whl", hash = "sha256:76063cb4c159a3e03e8144399851fe17abcab307bf85f5c4d585d10319cefcea", size = 5372938, upload-time = "2026-10-02T07:54:23.99Z" },
+    { url = "https://files.pythonhosted.org/packages/5c/6e/74fb4e45689d5cd8a74d9f99f8aef9c7a3dfda1acf7fcd887e3f21bb798d/dlib_bin-20.0.1.post1-cp315-cp315-win_amd64.whl", hash = "sha256:359f77cf332d40b996c87bd91862eefb4b5f2f5cca26aa66b2a8af3374dfb597", size = 2882103, upload-time = "2026-10-02T07:54:25.566Z" },
+]
+
+[[package]]
 name = "filelock"
 version = "4.7.0"
 source = { registry = "https://pypi.org/simple" }
@@ -43,6 +68,7 @@ name = "it-research-lab3-image-processing"
 version = "0.1.0"
 source = { virtual = "." }
 dependencies = [
+    { name = "dlib-bin" },
     { name = "numpy" },
     { name = "opencv-python" },
 ]
@@ -55,6 +81,7 @@ dev = [
 
 [package.metadata]
 requires-dist = [
+    { name = "dlib-bin", specifier = ">=20.0.1.post1" },
     { name = "numpy", specifier = ">=2.5.5" },
     { name = "opencv-python", specifier = ">=5.1.0.95" },
 ]
