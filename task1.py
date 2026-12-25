@@ -7,6 +7,7 @@ from transformer import ImageTransformer
 
 SOURCE = Path("images/red_carpet_2014.jpg")
 OUTPUT_DIR = Path("output/task1")
+AUTHOR = "Popudniak"
 
 ANGLES = (15, 45, -45)
 CONTRASTS = (
@@ -26,7 +27,7 @@ def add_label(image: np.ndarray, text: str) -> np.ndarray:
     for color, thickness in (((0, 0, 0), 6), ((255, 255, 255), 2)):
         cv2.putText(
             img=result,
-            text=text,
+            text=f"{text}, {AUTHOR}",
             org=(20, result.shape[0] - 30),
             fontFace=cv2.FONT_HERSHEY_SIMPLEX,
             fontScale=1.0,
