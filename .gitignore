@@ -226,3 +226,6 @@ __marimo__/
 
 # Script results
 output/
+
+# Downloaded models
+models/
